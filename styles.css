@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    color: #FBD607;
+    text-align: center;
+    font-family: "MedievalSharp", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#hero {
+    background-image: url("images/hogwarts.gif");
+    background-size: cover;
+    padding: 20px 0 60px 0;
+}
+
+#main-logo {
+    width: 100px;
+}
+
+/*
+Challenge:
+Add a blurred border around the <h1> using
+the text-shadow technique you just learned. Set
+the blur to 4px and the color to black.
+*/
+#title{
+    text-shadow: 0px 0px 4px black;
+}
+.btn {
+    padding: 6px 12px;
+    background: #E1CDD0;
+    border-radius: 5px;
+    border: none;
+    font-family: "MedievalSharp", cursive;
+    font-style: normal;
+    color: #AF0003;
+    font-weight: bold;
+}
+
+.underline {
+    border-bottom: 4px solid #AF0003;
+}
+   
+h3{
+    color: #AF0003;
+}
